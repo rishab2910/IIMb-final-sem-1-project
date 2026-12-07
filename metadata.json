@@ -1,0 +1,6 @@
+{
+  "name": "Burger Hood | Ulhasnagar",
+  "description": "Burger Hood in Gol Maidan, Ulhasnagar No. 1. Bold crispy burgers, loaded cheese melts, and peri-peri fries crafted fresh every evening.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
